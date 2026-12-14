@@ -51,7 +51,7 @@ The **Coverage** workspace contains a curated registry of public-source tools, g
 - **Integration candidate** — useful API/self-hosted systems that are not yet represented as live TraceForge evidence.
 - **Manual pivot** — external review-first sources.
 
-The catalog includes 48 structured sources spanning people/social, company research, domains/DNS, infrastructure, archives, threat triage, documents, media verification, maps/geolocation, courts/public records, due diligence, analysis, and workflow tooling.
+The catalog includes 49 structured sources spanning people/social, company research, domains/DNS, infrastructure, archives, threat triage, documents, media verification, maps/geolocation, courts/public records, due diligence, analysis, and workflow tooling.
 
 The catalog is informed by current OSINT4ALL research and primary tool sites. It is a maintained shortlist, not a mirror, paid ranking, or endorsement.
 
