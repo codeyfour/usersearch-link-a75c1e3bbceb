@@ -298,6 +298,14 @@ const SOURCE_CATALOG = [
     limit:'Enrichment is not identity proof. Corroborate consequential matches with independent public sources.'
   },
   {
+    id:'usersearch', name:'UserSearch', category:'People & social',
+    inputs:['username','email','phone'], outputs:['account clues','research leads'],
+    access:['Browser','SaaS'], pricing:'Freemium', mode:'manual',
+    url:'https://usersearch.com/', checked:'2026-12-14',
+    bestFor:'Username, email and phone research through public sources and integrated premium data in one platform.',
+    limit:'Some username searches need no account; full access requires an account and premium data is paid. Review source provenance and independently corroborate matches.'
+  },
+  {
     id:'hunter', name:'Hunter', category:'Company research',
     inputs:['domain','company','email'], outputs:['professional email clues','verification signals'],
     access:['Browser','API','SaaS'], pricing:'Freemium', mode:'manual',
